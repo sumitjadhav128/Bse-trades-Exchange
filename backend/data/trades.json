@@ -1,0 +1,26 @@
+[
+    {
+        "tradeId": "T1001",
+        "client": "ABC Securities",
+        "symbol": "RELIANCE",
+        "quantity": 100,
+        "price": 2450.50,
+        "timestamp": "2026-08-27T10:00:00Z"
+    },
+    {
+        "tradeId": "T1002",
+        "client": "XYZ Capital",
+        "symbol": "TCS",
+        "quantity": 50,
+        "price": 3200.75,
+        "timestamp": "2026-08-27T10:01:00Z"
+    },
+    {
+        "tradeId": "T1003",
+        "client": "PQR Investments",
+        "symbol": "INFY",
+        "quantity": 200,
+        "price": 1800.25,
+        "timestamp": "2026-08-27T10:02:00Z"
+    }
+]
